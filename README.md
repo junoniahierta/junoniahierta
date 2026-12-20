@@ -2,7 +2,7 @@
 
 > for human, grossly underqualified. . .
 
-hallo! my name is $\color{#E8A16F}{\text{mitch}}$ or $\color{#F2C77E}{\text{julian}}$ <br> 20, she/him — queer & trans <br> *suspected autism, be mindful!*
+hallo! my name is $\color{#E8A16F}{\text{mitch}}$ or $\color{#F2C77E}{\text{jones}}$ <br> 20, she/him — queer & trans <br> *suspected autism, be mindful!*
 
 
 > for canine, grossly overqualified. . .
